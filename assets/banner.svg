@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" height="300">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120" />
+      <stop offset="55%" stop-color="#111c33" />
+      <stop offset="100%" stop-color="#172542" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+    <linearGradient id="barGrad1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0.15" />
+    </linearGradient>
+    <linearGradient id="barGrad2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#059669" stop-opacity="0.15" />
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="24" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="300" rx="16" fill="url(#bgGrad)" />
+
+  <!-- Subtle Grid -->
+  <g stroke="#1e293b" stroke-width="1" opacity="0.6">
+    <line x1="0" y1="60" x2="1200" y2="60" />
+    <line x1="0" y1="120" x2="1200" y2="120" />
+    <line x1="0" y1="180" x2="1200" y2="180" />
+    <line x1="0" y1="240" x2="1200" y2="240" />
+    <line x1="200" y1="0" x2="200" y2="300" />
+    <line x1="400" y1="0" x2="400" y2="300" />
+    <line x1="600" y1="0" x2="600" y2="300" />
+    <line x1="800" y1="0" x2="800" y2="300" />
+    <line x1="1000" y1="0" x2="1000" y2="300" />
+  </g>
+
+  <!-- Ambient Animated Orbs (Background) -->
+  <circle cx="980" cy="70" r="90" fill="#38bdf8" opacity="0.08" filter="url(#glow)">
+    <animate attributeName="r" values="85;105;85" dur="7s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="150" cy="250" r="80" fill="#818cf8" opacity="0.08" filter="url(#glow)">
+    <animate attributeName="r" values="75;95;75" dur="9s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Dynamic Financial Chart Elements (Right Side, Background) -->
+  <g transform="translate(830, 65)" opacity="0.85">
+    <!-- Animated Bars -->
+    <rect x="0" y="110" width="24" height="70" rx="4" fill="url(#barGrad1)">
+      <animate attributeName="height" values="70;95;70" dur="4s" repeatCount="indefinite" />
+      <animate attributeName="y" values="110;85;110" dur="4s" repeatCount="indefinite" />
+    </rect>
+    <rect x="38" y="80" width="24" height="100" rx="4" fill="url(#barGrad2)">
+      <animate attributeName="height" values="100;120;100" dur="4.5s" repeatCount="indefinite" />
+      <animate attributeName="y" values="80;60;80" dur="4.5s" repeatCount="indefinite" />
+    </rect>
+    <rect x="76" y="95" width="24" height="85" rx="4" fill="url(#barGrad1)">
+      <animate attributeName="height" values="85;65;85" dur="3.8s" repeatCount="indefinite" />
+      <animate attributeName="y" values="95;115;95" dur="3.8s" repeatCount="indefinite" />
+    </rect>
+    <rect x="114" y="55" width="24" height="125" rx="4" fill="url(#barGrad2)">
+      <animate attributeName="height" values="125;145;125" dur="5s" repeatCount="indefinite" />
+      <animate attributeName="y" values="55;35;55" dur="5s" repeatCount="indefinite" />
+    </rect>
+    <rect x="152" y="70" width="24" height="110" rx="4" fill="url(#barGrad1)">
+      <animate attributeName="height" values="110;90;110" dur="4.2s" repeatCount="indefinite" />
+      <animate attributeName="y" values="70;90;70" dur="4.2s" repeatCount="indefinite" />
+    </rect>
+    <rect x="190" y="35" width="24" height="145" rx="4" fill="url(#barGrad2)">
+      <animate attributeName="height" values="145;165;145" dur="4.8s" repeatCount="indefinite" />
+      <animate attributeName="y" values="35;15;35" dur="4.8s" repeatCount="indefinite" />
+    </rect>
+    <rect x="228" y="50" width="24" height="130" rx="4" fill="url(#barGrad1)">
+      <animate attributeName="height" values="130;110;130" dur="3.6s" repeatCount="indefinite" />
+      <animate attributeName="y" values="50;70;50" dur="3.6s" repeatCount="indefinite" />
+    </rect>
+    <rect x="266" y="20" width="24" height="160" rx="4" fill="url(#barGrad2)">
+      <animate attributeName="height" values="160;175;160" dur="5.2s" repeatCount="indefinite" />
+      <animate attributeName="y" values="20;5;20" dur="5.2s" repeatCount="indefinite" />
+    </rect>
+
+    <!-- Animated Trend Line -->
+    <polyline
+      fill="none"
+      stroke="#38bdf8"
+      stroke-width="2.5"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      points="12,100 50,70 88,85 126,45 164,60 202,25 240,40 278,10"
+      stroke-dasharray="400"
+      stroke-dashoffset="400">
+      <animate attributeName="stroke-dashoffset" values="400;0;0" dur="3.5s" repeatCount="indefinite" />
+    </polyline>
+  </g>
+
+  <!-- Foreground Title & Subtitle (Guaranteed unobstructed) -->
+  <g transform="translate(64, 92)">
+    <!-- Animated Accent Pill -->
+    <rect x="0" y="-28" width="120" height="4" rx="2" fill="url(#accentGrad)">
+      <animate attributeName="width" values="120;180;120" dur="4s" repeatCount="indefinite" />
+    </rect>
+
+    <text x="0" y="18" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">
+      Awesome Custom Financial
+    </text>
+    <text x="0" y="64" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="url(#accentGrad)" letter-spacing="-0.5">
+      Report Builder
+    </text>
+    <text x="0" y="106" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#cbd5e1">
+      Curated SaaS Platforms &amp; Open-Source Projects for P&amp;L, Balance Sheet, Cash Flow &amp; FP&amp;A
+    </text>
+  </g>
+</svg>
