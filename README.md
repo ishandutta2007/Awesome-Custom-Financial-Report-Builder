@@ -40,67 +40,24 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
+## Sector Overview & Market Dynamics
+
+The global Financial Planning & Analysis (FP&A) and financial reporting software market is valued at approximately **$4.9 billion** (expanding at ~10.5% CAGR toward $12B+ by the mid-2030s). The sector exhibits a **hybrid structure**: it is **concentrated at the enterprise tier** (dominated by ERP/EPM giants like Oracle, SAP, Workday, and Anaplan) and **highly fragmented across the mid-market and SMB segments**, where dozens of specialized Excel-native, cloud-modeling, and accounting-adjacent vendors compete.
+
 ## SaaS/Hosted Platforms
 
-
-
-- **[Xero Report Builder](https://xero.com)**  
-
-  Customizable cloud financial reporting engine inside Xero allowing businesses and advisors to tailor P&L, Balance Sheet, and Cash Flow layouts, formulas, and comparative periods.
-
-
-
-- **[Fathom](https://fathomhq.com)**  
-
-  Financial analysis, management reporting, and cash-flow forecasting platform transforming Xero, QuickBooks, and Excel data into visual KPI scorecards and board packs.
-
-
-
-- **[Spotlight Reporting](https://spotlightreporting.com)**  
-
-  Multi-entity financial reporting, consolidation, and three-way forecasting suite built for CFOs, accounting firms, and franchise groups.
-
-
-
-- **[Syft Analytics (Acquired by Xero)](https://syftanalytics.com)**  
-
-  Interactive financial reporting, consolidation, and anomaly-detection platform turning accounting ledger data into customizable visual statements and benchmarks.
-
-
-
-- **[Reach Reporting](https://reachreporting.com)**  
-
-  Visual financial reporting and automated dashboard builder featuring live ledger metrics, custom formula rows, and white-labeled client management reports.
-
-
-
-- **[Datarails](https://datarails.com)**  
-
-  Excel-native FP&A and financial reporting platform automating data consolidation, variance analysis, and board-ready financial packs while preserving existing Excel models.
-
-
-
-- **[Cube](https://cubesoftware.com)**  
-
-  Spreadsheet-native FP&A platform connecting ERP and HRIS data directly to Excel and Google Sheets for multi-dimensional financial reporting and scenario modeling.
-
-
-
-- **[Vena](https://venasolutions.com)**  
-
-  Complete planning and financial close reporting platform combining a native Excel interface with centralized OLAP modeling, workflow approvals, and audit trails.
-
-
-
-- **[Jirav](https://jirav.com)**  
-
-  All-in-one FP&A, budgeting, and custom financial reporting solution uniting accounting actuals, workforce plans, and operational KPIs into executive dashboards.
-
-
-
-- **[Microsoft Power BI](https://microsoft.com)**  
-
-  Enterprise business intelligence and interactive data modeling platform widely used by finance teams for custom DAX financial statements, waterfall charts, and ERP drill-downs.
+| Product | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Microsoft Power BI](https://microsoft.com)** | Enterprise business intelligence and interactive data modeling platform widely used by finance teams for custom DAX financial statements, waterfall charts, and ERP drill-downs. | **$14/user/mo** (Power BI Pro, billed annually) | **Free forever** (Desktop + personal "My Workspace"); no sharing/collaboration; 1 GB semantic model limit. | **~$3.27T** market cap (~$346.4B TTM revenue) |
+| **[Xero Report Builder](https://xero.com)** | Customizable cloud financial reporting engine inside Xero allowing businesses and advisors to tailor P&L, Balance Sheet, and Cash Flow layouts, formulas, and comparative periods. | **~$25–$27/mo** (Starter/Ignite tier) | **30-day free trial** (full access, no credit card); converts to read-only mode afterward. | **~$8.9B–$13.4B** market cap (~$1.3B–$1.58B USD annual revenue) |
+| **[Vena](https://venasolutions.com)** | Complete planning and financial close reporting platform combining a native Excel interface with centralized OLAP modeling, workflow approvals, and audit trails. | **~$5,000–$10,000+/yr** base license (mid-market typically $75k–$250k+/yr) | **No free tier or self-serve trial**; requires a customized live demo. | **$1B+** valuation (~$100M–$116M+ ARR) |
+| **[Datarails](https://datarails.com)** | Excel-native FP&A and financial reporting platform automating data consolidation, variance analysis, and board-ready financial packs while preserving existing Excel models. | **~$24,000/yr** starting (mid-market typically $35k–$80k/yr) | **No free tier or self-serve trial**; 30-minute personalized demo only. | **Late-stage venture** (hundreds of millions valuation) |
+| **[Syft Analytics (Acquired by Xero)](https://syftanalytics.com)** | Interactive financial reporting, consolidation, and anomaly-detection platform turning accounting ledger data into customizable visual statements and benchmarks. | **~$19–$23/mo** | **14-day free trial**; basic tiers limited to 24-hour data sync frequency. | **~$70M USD** acquisition by Xero (Sept 2024) |
+| **[Cube](https://cubesoftware.com)** | Spreadsheet-native FP&A platform connecting ERP and HRIS data directly to Excel and Google Sheets for multi-dimensional financial reporting and scenario modeling. | **~$1,250/mo** (~$15,000+/yr) | **No public self-serve trial**; tailored sandbox/POC provisioned after demo. | **~$24M–$29M** est. ARR (~$65M total funding) |
+| **[Spotlight Reporting](https://spotlightreporting.com)** | Multi-entity financial reporting, consolidation, and three-way forecasting suite built for CFOs, accounting firms, and franchise groups. | **~$75/mo** (Business, 1 org) / **~$295/mo** (Advisor, up to 10 orgs) | **14-day free trial** (no credit card); capped by tier organization limits. | **~$10.7M** est. ARR |
+| **[Fathom](https://fathomhq.com)** | Financial analysis, management reporting, and cash-flow forecasting platform transforming Xero, QuickBooks, and Excel data into visual KPI scorecards and board packs. | **~$59/mo** (Pro Starter, 1 company) / **$67/mo** (Portfolio, up to 100 companies) | **14-day free trial** (no credit card); tiered by number of connected company files. | **Private** (bootstrapped/profitable, undisclosed) |
+| **[Jirav](https://jirav.com)** | All-in-one FP&A, budgeting, and custom financial reporting solution uniting accounting actuals, workforce plans, and operational KPIs into executive dashboards. | **~$10,000/yr** (Direct Starter) / **$50–$74/mo per client** (Accounting wholesale) | **No free tier or self-serve trial**; sales demo & consultation required. | **Private** (venture-backed, undisclosed) |
+| **[Reach Reporting](https://reachreporting.com)** | Visual financial reporting and automated dashboard builder featuring live ledger metrics, custom formula rows, and white-labeled client management reports. | **$149/mo** (1 data connection) | **30-day free trial** (full access, no credit card); defaults to $0 view-only plan with workspace member limits. | **Private** (undisclosed) |
 
 
 
